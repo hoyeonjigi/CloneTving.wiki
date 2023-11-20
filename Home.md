@@ -1,1 +1,1 @@
-Welcome to the CloneTving wiki!
+# 팀 호연지기의 티빙 클론코딩을 위한 Wiki 입니다.
